@@ -1,0 +1,331 @@
+﻿<UserControl
+    x:Class="ZmotionAppV0.Views.ManualView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:h="clr-namespace:ZmotionAppV0.Helpers"
+    h:InputErrors.HasErrors="{Binding HasInputError, Mode=OneWayToSource}"
+    h:InputErrors.Track="True">
+    <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+        <Grid
+            MinWidth="860"
+            MaxWidth="1300"
+            Margin="6">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="350" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+            <!--  ===== Cột trái: tham số  =====  -->
+            <StackPanel Grid.Column="0">
+
+                <GroupBox Header="Tham số trục" Style="{StaticResource GroupBoxStyle}">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="160" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+
+                        <TextBlock
+                            Grid.Row="0"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SectionTitleStyle}"
+                            Text="Axis:" />
+                        <ComboBox
+                            Grid.Row="0"
+                            Grid.Column="1"
+                            DisplayMemberPath="Name"
+                            ItemsSource="{Binding Axes}"
+                            SelectedItem="{Binding SelectedAxis}" />
+
+                        <TextBlock
+                            Grid.Row="1"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SectionTitleStyle}"
+                            Text="UNIT:" />
+                        <TextBox
+                            Grid.Row="1"
+                            Grid.Column="1"
+                            Style="{StaticResource ValueBoxStyle}"
+                            Text="{h:NumberBinding SelectedAxis.Unit}" />
+
+                        <TextBlock
+                            Grid.Row="2"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SectionTitleStyle}"
+                            Text="Tốc độ (units/s):" />
+                        <TextBox
+                            Grid.Row="2"
+                            Grid.Column="1"
+                            Style="{StaticResource ValueBoxStyle}"
+                            Text="{h:NumberBinding SelectedAxis.VelRun}" />
+
+                        <TextBlock
+                            Grid.Row="3"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SectionTitleStyle}"
+                            Text="Tốc độ Jog (units/s):" />
+                        <TextBox
+                            Grid.Row="3"
+                            Grid.Column="1"
+                            Style="{StaticResource ValueBoxStyle}"
+                            Text="{h:NumberBinding SelectedAxis.VelJog}" />
+
+                        <TextBlock
+                            Grid.Row="4"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SectionTitleStyle}"
+                            Text="Gia tốc (units/s2):" />
+                        <TextBox
+                            Grid.Row="4"
+                            Grid.Column="1"
+                            Style="{StaticResource ValueBoxStyle}"
+                            Text="{h:NumberBinding SelectedAxis.Acc}" />
+
+                        <TextBlock
+                            Grid.Row="5"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SectionTitleStyle}"
+                            Text="Giảm tốc (units/s2):" />
+                        <TextBox
+                            Grid.Row="5"
+                            Grid.Column="1"
+                            Style="{StaticResource ValueBoxStyle}"
+                            Text="{h:NumberBinding SelectedAxis.Dec}" />
+
+                        <TextBlock
+                            Grid.Row="6"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SectionTitleStyle}"
+                            Text="Vị trí đặt / quãng đường:" />
+                        <TextBox
+                            Grid.Row="6"
+                            Grid.Column="1"
+                            Style="{StaticResource ValueBoxStyle}"
+                            Text="{h:NumberBinding TargetPosition}" />
+                    </Grid>
+                </GroupBox>
+
+                <GroupBox Header="Tham số home" Style="{StaticResource GroupBoxStyle}">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="160" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+
+                        <TextBlock
+                            Grid.Row="0"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SectionTitleStyle}"
+                            Text="Home Mode:" />
+                        <TextBox
+                            Grid.Row="0"
+                            Grid.Column="1"
+                            Style="{StaticResource ValueBoxStyle}"
+                            Text="{h:NumberBinding SelectedAxis.Home.Mode, IsInteger=True}" />
+
+                        <TextBlock
+                            Grid.Row="1"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SectionTitleStyle}"
+                            Text="Home Speed (unit/s):" />
+                        <TextBox
+                            Grid.Row="1"
+                            Grid.Column="1"
+                            Style="{StaticResource ValueBoxStyle}"
+                            Text="{h:NumberBinding SelectedAxis.Home.VelHome}" />
+
+                        <TextBlock
+                            Grid.Row="2"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SectionTitleStyle}"
+                            Text="Home CSpeed (unit/s):" />
+                        <TextBox
+                            Grid.Row="2"
+                            Grid.Column="1"
+                            Style="{StaticResource ValueBoxStyle}"
+                            Text="{h:NumberBinding SelectedAxis.Home.VelCreep}" />
+
+                        <TextBlock
+                            Grid.Row="3"
+                            VerticalAlignment="Center"
+                            Style="{StaticResource SectionTitleStyle}"
+                            Text="Home ACC/DECE (unit/s2):" />
+                        <TextBox
+                            Grid.Row="3"
+                            Grid.Column="1"
+                            Style="{StaticResource ValueBoxStyle}"
+                            Text="{h:NumberBinding SelectedAxis.Home.Acc}" />
+                    </Grid>
+                </GroupBox>
+            </StackPanel>
+
+            <!--  ===== Cột phải: trạng thái và điều khiển  =====  -->
+            <StackPanel Grid.Column="1">
+
+                <GroupBox Header="Bảng Trạng thái điều khiển" Style="{StaticResource GroupBoxStyle}">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="190" />
+                        </Grid.ColumnDefinitions>
+
+                        <!--  Các ô chỉ đọc: nhãn bên trái, giá trị bên phải  -->
+                        <Grid Grid.Column="0" Margin="0,0,8,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="120" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+
+                            <TextBlock
+                                Grid.Row="0"
+                                Style="{StaticResource StatusLabelStyle}"
+                                Text="Vị trí hiện tại:" />
+                            <TextBox
+                                Grid.Row="0"
+                                Grid.Column="1"
+                                IsReadOnly="True"
+                                Style="{StaticResource ValueBoxStyle}"
+                                Text="{Binding State.Position, Mode=OneWay, StringFormat=F3}" />
+
+                            <TextBlock
+                                Grid.Row="1"
+                                Style="{StaticResource StatusLabelStyle}"
+                                Text="Tốc độ hiện tại:" />
+                            <TextBox
+                                Grid.Row="1"
+                                Grid.Column="1"
+                                IsReadOnly="True"
+                                Style="{StaticResource ValueBoxStyle}"
+                                Text="{Binding State.Speed, Mode=OneWay, StringFormat=F2}" />
+
+                            <TextBlock
+                                Grid.Row="2"
+                                Style="{StaticResource StatusLabelStyle}"
+                                Text="Trạng thái trục:" />
+                            <TextBox
+                                Grid.Row="2"
+                                Grid.Column="1"
+                                IsReadOnly="True"
+                                Style="{StaticResource ValueBoxStyle}"
+                                Text="{Binding StatusText, Mode=OneWay}" />
+
+                            <TextBlock
+                                Grid.Row="3"
+                                Style="{StaticResource StatusLabelStyle}"
+                                Text="Lí do dừng:" />
+                            <TextBox
+                                Grid.Row="3"
+                                Grid.Column="1"
+                                IsReadOnly="True"
+                                Style="{StaticResource ValueBoxStyle}"
+                                Text="{Binding StopReasonText, Mode=OneWay}" />
+                        </Grid>
+
+                        <!--  Đèn trạng thái  -->
+                        <GroupBox
+                            Grid.Column="1"
+                            VerticalAlignment="Top"
+                            Header="Trạng thái"
+                            Style="{StaticResource GroupBoxStyle}">
+                            <StackPanel>
+
+                                <Border Style="{StaticResource StatusRowStyle}">
+                                    <DockPanel>
+                                        <Ellipse DockPanel.Dock="Right" Style="{StaticResource LedStyle}" Tag="{Binding State.ServoOn}" />
+                                        <TextBlock Style="{StaticResource StatusLabelStyle}" Text="ENABLE" />
+                                    </DockPanel>
+                                </Border>
+
+                                <Border Style="{StaticResource StatusRowStyle}">
+                                    <DockPanel>
+                                        <Ellipse DockPanel.Dock="Right" Style="{StaticResource LedAlarmStyle}" Tag="{Binding State.LimitPos}" />
+                                        <TextBlock Style="{StaticResource StatusLabelStyle}" Text="LIMIT +" />
+                                    </DockPanel>
+                                </Border>
+
+                                <Border Style="{StaticResource StatusRowStyle}">
+                                    <DockPanel>
+                                        <Ellipse DockPanel.Dock="Right" Style="{StaticResource LedAlarmStyle}" Tag="{Binding State.LimitNeg}" />
+                                        <TextBlock Style="{StaticResource StatusLabelStyle}" Text="LIMIT -" />
+                                    </DockPanel>
+                                </Border>
+
+                                <Border BorderThickness="0" Style="{StaticResource StatusRowStyle}">
+                                    <DockPanel>
+                                        <Ellipse DockPanel.Dock="Right" Style="{StaticResource LedStyle}" Tag="{Binding State.Homed}" />
+                                        <TextBlock Style="{StaticResource StatusLabelStyle}" Text="HOMED" />
+                                    </DockPanel>
+                                </Border>
+
+                            </StackPanel>
+                        </GroupBox>
+                    </Grid>
+                </GroupBox>
+
+                <!--  Bảng điều khiển: 4 cột x 2 hàng, chiều cao nút cố định  -->
+                <GroupBox Header="Bảng Điều khiển" Style="{StaticResource GroupBoxStyle}">
+                    <UniformGrid Columns="4">
+                        <Button
+                            Command="{Binding ServoCommand}"
+                            Content="{Binding ServoText}"
+                            Style="{StaticResource HmiButtonStyle}" />
+                        <Button
+                            Command="{Binding HomeCommand}"
+                            Content="Home"
+                            Style="{StaticResource HmiButtonStyle}" />
+                        <Button
+                            Command="{Binding MoveAbsCommand}"
+                            Content="Move Abs"
+                            Style="{StaticResource HmiButtonStyle}" />
+                        <Button
+                            Command="{Binding MoveRelCommand}"
+                            Content="Move Rel"
+                            Style="{StaticResource HmiButtonStyle}" />
+                        <Button
+                            h:HoldButton.PressCommand="{Binding JogPosCommand}"
+                            h:HoldButton.ReleaseCommand="{Binding JogStopCommand}"
+                            Content="Jog +"
+                            Style="{StaticResource HmiButtonStyle}" />
+                        <Button
+                            h:HoldButton.PressCommand="{Binding JogNegCommand}"
+                            h:HoldButton.ReleaseCommand="{Binding JogStopCommand}"
+                            Content="Jog -"
+                            Style="{StaticResource HmiButtonStyle}" />
+                        <Button
+                            Background="Yellow"
+                            Command="{Binding ResetCommand}"
+                            Content="Reset"
+                            Foreground="Black"
+                            Style="{StaticResource HmiButtonStyle}" />
+                        <Button
+                            Background="Red"
+                            Command="{Binding StopCommand}"
+                            Content="Stop"
+                            Style="{StaticResource HmiButtonStyle}" />
+                    </UniformGrid>
+                </GroupBox>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

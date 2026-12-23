@@ -1,4 +1,4 @@
-<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
     <!--  button template  -->
     <ControlTemplate x:Key="FlatButtonTemplate" TargetType="Button">
         <Grid>
@@ -263,6 +263,37 @@
         <Style.Triggers>
             <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="True">
                 <Setter Property="Fill" Value="{StaticResource LedOnBrush}" />
+            </DataTrigger>
+        </Style.Triggers>
+    </Style>
+    <!--  LED cảnh báo (limit): sáng đỏ  -->
+    <Style
+        x:Key="LedAlarmStyle"
+        BasedOn="{StaticResource LedStyle}"
+        TargetType="Ellipse">
+        <Style.Triggers>
+            <DataTrigger Binding="{Binding RelativeSource={RelativeSource Self}, Path=Tag}" Value="True">
+                <Setter Property="Fill" Value="{StaticResource LedErrorBrush}" />
+            </DataTrigger>
+        </Style.Triggers>
+    </Style>
+    <!--  Ô cảnh báo trên header: DataContext là MainViewModel  -->
+    <Style x:Key="AlarmDotStyle" TargetType="Ellipse">
+        <Setter Property="Fill" Value="{StaticResource LedOffBrush}" />
+        <Style.Triggers>
+            <DataTrigger Binding="{Binding HasAlarm}" Value="True">
+                <Setter Property="Fill" Value="{StaticResource LedErrorBrush}" />
+            </DataTrigger>
+        </Style.Triggers>
+    </Style>
+    <Style x:Key="AlarmTextStyle" TargetType="TextBlock">
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="Foreground" Value="{StaticResource SuccessBrush}" />
+        <Setter Property="MaxWidth" Value="560" />
+        <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+        <Style.Triggers>
+            <DataTrigger Binding="{Binding HasAlarm}" Value="True">
+                <Setter Property="Foreground" Value="{StaticResource DangerSoftBrush}" />
             </DataTrigger>
         </Style.Triggers>
     </Style>
