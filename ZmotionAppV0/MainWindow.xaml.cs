@@ -23,6 +23,7 @@ namespace ZmotionAppV0
         public MainWindow()
         {
             InitializeComponent();
+            DataContext = new ViewModels.MainViewModel();
         }
     }
 }

@@ -1,0 +1,19 @@
+﻿{
+  "version": 1,
+  "axes": [
+    {
+      "name": "X",
+      "axisNo": 0,
+      "node": 0,
+      "unit": 10000,// 10000 xung = 1 mm ((p/r)/pitch)
+      "velMax": 500,
+      "velRun": 100, "acc": 500, "dec": 500, "sRampMs": 20,//sRampMs: là thời gian làm mượt tăng tốc/giảm tốc
+      "velJog": 20,
+      "home": {
+        "mode": 13, "velHome": 20, "velCreep": 10, "acc":100
+        //,"datumIn": 0, "fwdIn": 1, "revIn": 2, //Số cổng I/O của cảm biến cso thể dùng nếu có vấn đề
+      },
+      "moveTimeoutMs": 15000
+    }
+  ]
+}

@@ -1,22 +1,53 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\",
+  "WorkspaceRootPath": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|c:\\users\\viaspc-00\\desktop\\zmotion\\project\\app\\zmotionappv0\\zmotionappv0\\zmotionappv0\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\zmotionappv0\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\zmotionappv0\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\zmotionappv0\\themes\\styles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\themes\\styles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\zmotionappv0\\libraries\\motion\\zmotion\\zm_motion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\libraries\\motion\\zmotion\\zm_motion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\zmotionappv0\\themes\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\themes\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\zmotionappv0\\libraries\\motion\\imotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\libraries\\motion\\imotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\zmotionappv0\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\zmotionappv0\\libraries\\motion\\inovance\\ino_motion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\libraries\\motion\\inovance\\ino_motion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|c:\\users\\dungnp-pc\\desktop\\motionapp\\zmotionappv0\\zmotionappv0\\libraries\\motion\\zmotion\\zmcaux.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\libraries\\motion\\zmotion\\zmcaux.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\zmotionappv0\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\zmotionappv0\\models\\axisconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\models\\axisconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\zmotionappv0\\services\\axisconfigloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\services\\axisconfigloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DungNP-PC\\AppData\\Local\\Temp\\.vsdbgsrc\\173f8bf6bad9870ee8bf683827408a05773fce899cb4da0fbd175d2ba63aa18d\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\zmotionappv0\\repository\\filename.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\repository\\filename.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\zmotionappv0\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A82487E-5BD2-4FAE-8303-602A49F1A2BC}|ZmotionAppV0\\ZmotionAppV0.csproj|solutionrelative:zmotionappv0\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,51 +57,153 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Colors.xaml",
-              "DocumentMoniker": "C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\ZmotionAppV0\\Themes\\Colors.xaml",
-              "RelativeDocumentMoniker": "ZmotionAppV0\\Themes\\Colors.xaml",
-              "ToolTip": "C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\ZmotionAppV0\\Themes\\Colors.xaml",
-              "RelativeToolTip": "ZmotionAppV0\\Themes\\Colors.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-18T10:26:01.079Z",
+              "DocumentIndex": 5,
+              "Title": "Zmcaux.cs",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\Libraries\\Motion\\Zmotion\\Zmcaux.cs",
+              "RelativeDocumentMoniker": "ZmotionAppV0\\Libraries\\Motion\\Zmotion\\Zmcaux.cs",
+              "ToolTip": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\Libraries\\Motion\\Zmotion\\Zmcaux.cs",
+              "RelativeToolTip": "ZmotionAppV0\\Libraries\\Motion\\Zmotion\\Zmcaux.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:26:28.154Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Styles.xaml",
-              "DocumentMoniker": "C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\ZmotionAppV0\\Themes\\Styles.xaml",
-              "RelativeDocumentMoniker": "ZmotionAppV0\\Themes\\Styles.xaml",
-              "ToolTip": "C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\ZmotionAppV0\\Themes\\Styles.xaml",
-              "RelativeToolTip": "ZmotionAppV0\\Themes\\Styles.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-18T10:05:27.31Z",
+              "DocumentIndex": 4,
+              "Title": "INO_Motion.cs",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\Libraries\\Motion\\Inovance\\INO_Motion.cs",
+              "RelativeDocumentMoniker": "ZmotionAppV0\\Libraries\\Motion\\Inovance\\INO_Motion.cs",
+              "ToolTip": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\Libraries\\Motion\\Inovance\\INO_Motion.cs",
+              "RelativeToolTip": "ZmotionAppV0\\Libraries\\Motion\\Inovance\\INO_Motion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T10:01:57.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ZM_Motion.cs",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\Libraries\\Motion\\Zmotion\\ZM_Motion.cs",
+              "RelativeDocumentMoniker": "ZmotionAppV0\\Libraries\\Motion\\Zmotion\\ZM_Motion.cs",
+              "ToolTip": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\Libraries\\Motion\\Zmotion\\ZM_Motion.cs",
+              "RelativeToolTip": "ZmotionAppV0\\Libraries\\Motion\\Zmotion\\ZM_Motion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T10:01:14.335Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\ZmotionAppV0\\App.xaml",
-              "RelativeDocumentMoniker": "ZmotionAppV0\\App.xaml",
-              "ToolTip": "C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\ZmotionAppV0\\App.xaml",
-              "RelativeToolTip": "ZmotionAppV0\\App.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-18T09:13:25.655Z",
+              "Title": "IMotion.cs",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\Libraries\\Motion\\IMotion.cs",
+              "RelativeDocumentMoniker": "ZmotionAppV0\\Libraries\\Motion\\IMotion.cs",
+              "ToolTip": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\Libraries\\Motion\\IMotion.cs",
+              "RelativeToolTip": "ZmotionAppV0\\Libraries\\Motion\\IMotion.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA3wCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T09:51:34.386Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AxisConfig.cs",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\Models\\AxisConfig.cs",
+              "RelativeDocumentMoniker": "ZmotionAppV0\\Models\\AxisConfig.cs",
+              "ToolTip": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\Models\\AxisConfig.cs",
+              "RelativeToolTip": "ZmotionAppV0\\Models\\AxisConfig.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T09:52:25.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\AppData\\Local\\Temp\\.vsdbgsrc\\173f8bf6bad9870ee8bf683827408a05773fce899cb4da0fbd175d2ba63aa18d\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\173f8bf6bad9870ee8bf683827408a05773fce899cb4da0fbd175d2ba63aa18d\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\DungNP-PC\\AppData\\Local\\Temp\\.vsdbgsrc\\173f8bf6bad9870ee8bf683827408a05773fce899cb4da0fbd175d2ba63aa18d\\XamlReader.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\173f8bf6bad9870ee8bf683827408a05773fce899cb4da0fbd175d2ba63aa18d\\XamlReader.cs [Read Only]",
+              "ViewState": "AgIAAFcBAAAAAAAAAAAgwGkBAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T09:49:13.562Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\viewmodels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "ZmotionAppV0\\viewmodels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\viewmodels\\ViewModelBase.cs",
+              "RelativeToolTip": "ZmotionAppV0\\viewmodels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T02:44:17.985Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\viewmodels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "ZmotionAppV0\\viewmodels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\viewmodels\\MainViewModel.cs",
+              "RelativeToolTip": "ZmotionAppV0\\viewmodels\\MainViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T10:13:00.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AxisConfigLoader.cs",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\services\\AxisConfigLoader.cs",
+              "RelativeDocumentMoniker": "ZmotionAppV0\\services\\AxisConfigLoader.cs",
+              "ToolTip": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\services\\AxisConfigLoader.cs",
+              "RelativeToolTip": "ZmotionAppV0\\services\\AxisConfigLoader.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T10:11:51.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FileName.cs",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\repository\\FileName.cs",
+              "RelativeDocumentMoniker": "ZmotionAppV0\\repository\\FileName.cs",
+              "ToolTip": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\repository\\FileName.cs",
+              "RelativeToolTip": "ZmotionAppV0\\repository\\FileName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T10:10:41.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ZmotionAppV0\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ZmotionAppV0\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAvwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T06:16:17.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\ZmotionAppV0\\MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\MainWindow.xaml",
               "RelativeDocumentMoniker": "ZmotionAppV0\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\VIASPC-00\\Desktop\\Zmotion\\Project\\APP\\ZmotionAppV0\\ZmotionAppV0\\ZmotionAppV0\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\DungNP-PC\\Desktop\\MotionApp\\ZmotionAppV0\\ZmotionAppV0\\MainWindow.xaml",
               "RelativeToolTip": "ZmotionAppV0\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-18T04:35:57.67Z",

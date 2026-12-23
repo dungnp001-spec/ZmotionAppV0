@@ -12,7 +12,7 @@
     <SolidColorBrush x:Key="DividerBrush" Color="#E3E8ED" />
 
     <!--  Màu nhấn / trạng thái  -->
-    <SolidColorBrush x:Key="AccentBrush" Color="#1976D2" />
+    <SolidColorBrush x:Key="AccentBrush" Color="#F4F6F8" />
     <SolidColorBrush x:Key="DangerBrush" Color="#E53935" />
     <SolidColorBrush x:Key="DangerSoftBrush" Color="#EF5350" />
     <SolidColorBrush x:Key="SuccessBrush" Color="#66BB6A" />
